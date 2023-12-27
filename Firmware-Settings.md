@@ -1,6 +1,17 @@
 Application will automatically detect if your controller has original or open source firmware.
 
 ## Original Firmware Settings
+![Screenshot_1703720172](https://github.com/S-CODE-pl/ChainBreaker/assets/153402537/377ed2b7-08e6-4868-87f0-713dd213af37)
+![Screenshot_1703720291](https://github.com/S-CODE-pl/ChainBreaker/assets/153402537/152746cb-50a8-4e03-8ce4-ad4e7c0ab3bb)
+![Screenshot_1703720358](https://github.com/S-CODE-pl/ChainBreaker/assets/153402537/ed66e2ab-8845-45d1-aaea-57584f493d4b)
+![Screenshot_1703720405](https://github.com/S-CODE-pl/ChainBreaker/assets/153402537/a8798694-780a-4739-aa56-2422e6653235)
+
+* Tap 'Load From File' button to load firmware settings from file.
+* Tap 'Save To File' button to save current firmware settings to file.
+* Tap 'Read' button to read firmware settings from controller.
+* Tap 'Write' button to write firmware settings to controller.
+
+More informations about firmware configuration can be find https://electricbike-blog.com/2015/06/26/a-hackers-guide-to-programming-the-bbs02/
 
 ## Open Source Firmware Settings
 ![Screenshot_1703718979](https://github.com/S-CODE-pl/ChainBreaker/assets/153402537/e3b01c1a-c54e-464c-b84c-9fc144b40579)
