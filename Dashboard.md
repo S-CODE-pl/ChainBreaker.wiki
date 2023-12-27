@@ -10,8 +10,9 @@
 
 
 ## Dashboard controls
-* Click first top left button to toggle WalkMode
-* Click second top left button to toggle Lights
-* Click Play button to record new ride
-* Click Star button to toggle limited mode
-* Click left/right arrows on the bottom to change assist level
+* Tap first top left button to toggle WalkMode.
+* Tap second top left button to toggle Lights.
+* Tap Play button to record new ride. When ride is in progress use Pause/Stop buttons to control you ride. Additionally, tapping on the ride time will redirect to ride details page.
+* Tap Star button to toggle limited mode.
+* Tap left/right arrows on the bottom to change assist level.
+* Double tap on the current assist level indicator will switch between Sport Mode (red color) and Standard Mode (white color).
