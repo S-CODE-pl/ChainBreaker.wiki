@@ -12,7 +12,15 @@
 ## Dashboard controls
 * Tap first top left button to toggle WalkMode.
 * Tap second top left button to toggle Lights.
-* Tap Play button to record new ride. When ride is in progress use Pause/Stop buttons to control you ride. Additionally, tapping on the ride time will redirect to ride details page.
-* Tap Star button to toggle limited mode.
+* Tap 'Play' button to record new ride. When ride is in progress use Pause/Stop buttons to control you ride. Additionally, tapping on the ride time will redirect to ride details page.
+* Tap 'Star' button to toggle Limited Mode.
 * Tap left/right arrows on the bottom to change assist level.
-* Double tap on the current assist level indicator will switch between Sport Mode (red color) and Standard Mode (white color).
+* Double tap on the current assist level indicator to switch between Sport Mode (red color) and Standard Mode (white color).
+
+## Limited Mode
+When this mode is activated:
+* Dashboard will show speed/voltage/power readings limited to set values in application settings.
+* Ride controls will be hidden.
+* Current Mode will be switched to Standard and Sport Mode will be disabled.
+* Limited Mode will be active even after restarting application.
+* Turning off Limited Mode can be secured by Phone PassKey/FingerPrint (in application settings).
